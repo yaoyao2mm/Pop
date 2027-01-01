@@ -1,0 +1,501 @@
+{
+  "schemaVersion": "1.0",
+  "id": "vision",
+  "name": "Vision",
+  "tagline": "Vibe Coding 时代的透明桌面微 OS",
+  "sourceRepoPath": "d:\\workspace\\Vision",
+  "category": "AI Desktop / Vibe Coding OS",
+  "status": "capturing",
+  "updatedAt": "2027-01-01T00:25:15.996Z",
+  "brief": {
+    "targetAudience": "用 Claude Code / Cursor / Codex / Antigravity 写工具的开发者、AI 玩家与桌面美学效率控",
+    "corePain": "AI 写出一堆超好用的本地小应用，却因为每次都要敲黑框命令、记端口、切几十个浏览器标签页，写完就吃灰。",
+    "unfairAdvantage": "Apple 液态玻璃三态变形（Full ⇄ Mini ⇄ Orb）+ 去浏览器化独立原生应用窗 + 双向 MCP 实时活体自动刷新。",
+    "hookStrategy": "前 3 秒直接全屏特写 Full → Mini 水晶条 → Orb 流光悬浮球的丝滑变形，同时抛中所有 Vibe Coding 玩家的痛点。",
+    "callToAction": "引导关注 + 评论区互动“你最想把哪个 AI 作品装进桌面” + 开源仓库/交流入口。"
+  },
+  "settings": {
+    "voice": "zh-CN-YunxiNeural",
+    "speechRate": 1.1,
+    "accentColor": "#FF5A36",
+    "subtitleSize": 50,
+    "showSafeZone": true,
+    "bgmVolume": 0.14,
+    "bgmFilename": null,
+    "fps": 30,
+    "pauseBetweenShotsSec": 0.18
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "act": "hook",
+      "title": "黄金 3 秒 · 三态变形视觉暴击",
+      "visualType": "screen_clip",
+      "includeIn": [
+        "portrait",
+        "landscape"
+      ],
+      "narration": "你用 AI 写了一堆本地小工具，每次打开却还要敲终端、找端口、翻几十个标签页？看看我给自己写的桌面微 OS，Vision。",
+      "headline": "Vibe Coding 时代的个人微 OS",
+      "subline": "HOOK · 0-6s",
+      "highlightKeywords": [
+        "AI",
+        "桌面微 OS",
+        "Vision"
+      ],
+      "estimatedDurationSec": 7.6,
+      "captureGuide": {
+        "required": true,
+        "action": "用 OpenScreen 录 6~8 秒高清桌面：从 Vision 全屏透明网格（Full）→ 按 Alt+M 缩成迷你水晶玻璃条（Mini）→ 按 Alt+O 变成 Siri 流光悬浮球（Orb）→ 再按 Alt+Space 丝滑弹回。",
+        "tip": "提前换成一张深色高级感壁纸、隐藏桌面杂乱图标，动作节奏干脆利落，每次变形后停顿 0.8 秒让观众看清。",
+        "targetDurationSec": 7,
+        "toolHint": "OpenScreen · 60fps · 自动平滑缩放"
+      },
+      "clip": null,
+      "audio": null,
+      "motion": {
+        "zoomFrom": 1,
+        "zoomTo": 1.08,
+        "focusX": 50,
+        "focusY": 48,
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "S02",
+      "act": "contrast",
+      "title": "痛点对比 · 为什么本地作品总吃灰",
+      "visualType": "split_compare",
+      "includeIn": [
+        "portrait",
+        "landscape"
+      ],
+      "narration": "以前 Vibe 出来的项目，写完全在硬盘吃灰：每次都要切目录、配环境、抢端口，关掉还会留一堆僵尸进程。",
+      "headline": "写完就吃灰？不是不好用，是启动太痛苦",
+      "subline": "BEFORE vs AFTER",
+      "highlightKeywords": [
+        "吃灰",
+        "抢端口",
+        "僵尸进程"
+      ],
+      "estimatedDurationSec": 7.2,
+      "captureGuide": {
+        "required": false,
+        "action": "纯代码动效对比卡（自动生成，无需录屏）",
+        "tip": "已由 Pop Studio 动效引擎内置排版，预览时可直接微调对比文案。",
+        "targetDurationSec": 7
+      },
+      "clip": null,
+      "audio": null,
+      "motion": {
+        "zoomFrom": 1,
+        "zoomTo": 1,
+        "focusX": 50,
+        "focusY": 50,
+        "transition": "slide",
+        "beforeTitle": "传统本地项目日常",
+        "beforeBullets": [
+          "开 3 个黑框终端手动敲 pnpm dev / python",
+          "端口冲突、虚拟环境报错、浏览器开 20 个 Tab",
+          "窗口关了后台还残留一堆僵尸子进程"
+        ],
+        "afterTitle": "装进 Vision 之后",
+        "afterBullets": [
+          "桌面液态玻璃网格，点图标零终端秒开",
+          "独立原生桌面窗口运行，彻底告别标签页地狱",
+          "自动分配端口 + 关闭即回收进程树"
+        ]
+      }
+    },
+    {
+      "id": "S03",
+      "act": "showcase",
+      "title": "颜值质感 · Apple 液态玻璃与水晶条",
+      "visualType": "screen_clip",
+      "includeIn": [
+        "portrait",
+        "landscape"
+      ],
+      "narration": "Vision 用苹果级的液态玻璃重构了整个空间。右上角实时切换纯净、Acrylic 雾透和 Mica 材质，顺手一缩就变成贴边水晶条，随时一键置顶。",
+      "headline": "液态玻璃质感 · 一键贴边置顶",
+      "subline": "LIQUID GLASS UI",
+      "highlightKeywords": [
+        "液态玻璃",
+        "Acrylic",
+        "Mica",
+        "水晶条"
+      ],
+      "estimatedDurationSec": 8.6,
+      "captureGuide": {
+        "required": true,
+        "action": "录 8~9 秒：鼠标移到右上角依次切换 纯净 / Acrylic / Mica 透明背景效果，再按 Ctrl+K 唤出命令面板快速搜索一个项目，最后切到 Mini 水晶条点一下置顶图钉。",
+        "tip": "OpenScreen 会自动放大鼠标点击位置，切材质时每次停 1 秒让通透感充分呈现。",
+        "targetDurationSec": 8,
+        "toolHint": "OpenScreen · 开启点击光圈"
+      },
+      "clip": null,
+      "audio": null,
+      "motion": {
+        "zoomFrom": 1.02,
+        "zoomTo": 1.12,
+        "focusX": 62,
+        "focusY": 28,
+        "transition": "fade"
+      }
+    },
+    {
+      "id": "S04",
+      "act": "showcase",
+      "title": "核心爽点 · 去浏览器化独立原生窗",
+      "visualType": "screen_clip",
+      "includeIn": [
+        "portrait",
+        "landscape"
+      ],
+      "narration": "最爽的是去浏览器化。不管是 React、Vite 还是 Python Web 应用，点一下图标零终端冷启动，直接弹出独立原生桌面窗口，像装好的专业软件一样丝滑。",
+      "headline": "去浏览器化 · 本地项目秒变原生 App",
+      "subline": "STANDALONE WINDOW",
+      "highlightKeywords": [
+        "去浏览器化",
+        "零终端",
+        "独立原生桌面窗口"
+      ],
+      "estimatedDurationSec": 9,
+      "captureGuide": {
+        "required": true,
+        "action": "录 8~10 秒：在 Vision 网格桌面里点击 1~2 个你本机托管的 Web 或 Python 作品，拍下状态指示灯变绿并直接弹出无地址栏的独立原生窗口，流畅交互两下。",
+        "tip": "挑你电脑里颜值最高、打开最快的 1~2 个项目演示，视觉冲击最强。",
+        "targetDurationSec": 9,
+        "toolHint": "OpenScreen · 录全屏或主显示器"
+      },
+      "clip": null,
+      "audio": null,
+      "motion": {
+        "zoomFrom": 1,
+        "zoomTo": 1.07,
+        "focusX": 50,
+        "focusY": 52,
+        "transition": "slide"
+      }
+    },
+    {
+      "id": "S05",
+      "act": "showcase",
+      "title": "王炸高潮 · Live Vibe 活体自动刷新",
+      "visualType": "screen_clip",
+      "includeIn": [
+        "portrait",
+        "landscape"
+      ],
+      "narration": "但真正让我离不开它的，是活体自动刷新闭环。拉出右侧 AI 伙伴抽屉，直连本机 Claude Code、Codex 或 Antigravity——边聊边改代码，左边独立窗口实时刷新，改完即现！",
+      "headline": "边聊边改 · 独立窗口活体自动刷新",
+      "subline": "LIVE VIBE AUTO-REFRESH",
+      "highlightKeywords": [
+        "活体自动刷新",
+        "Claude Code",
+        "Codex",
+        "改完即现"
+      ],
+      "estimatedDurationSec": 10.6,
+      "captureGuide": {
+        "required": true,
+        "action": "录 10 秒左右（最核心高潮！）：左边摆着 Vision 托管运行中的小应用窗口，右边在 AI 抽屉发送一句简单的视觉改动指令（如换主题色/改标题），拍下 AI 改完后左侧窗口无需手动刷新就自动变化的瞬间。",
+        "tip": "如果 AI 思考等了 5 秒，放心正常录完，后续我们可以在 Pop Studio 里直接裁剪加速或跳过等待片段。",
+        "targetDurationSec": 10,
+        "toolHint": "OpenScreen · 建议 2K/1080p 清晰录屏"
+      },
+      "clip": null,
+      "audio": null,
+      "motion": {
+        "zoomFrom": 1,
+        "zoomTo": 1.1,
+        "focusX": 54,
+        "focusY": 50,
+        "transition": "zoom"
+      }
+    },
+    {
+      "id": "S06",
+      "act": "showcase",
+      "title": "颜值细节 · Apple 级图标工坊",
+      "visualType": "screen_clip",
+      "includeIn": [
+        "portrait",
+        "landscape"
+      ],
+      "narration": "为了治好桌面强迫症，我还内置了苹果级图标工坊：陶瓷釉白、液态彩、曜石钛黑三种材质随便混搭，也能让 AI 通过 MCP 给新项目现画一枚玻璃感图标。",
+      "headline": "内置 Apple 级双层玻璃图标工坊",
+      "subline": "APPLE ICON STUDIO",
+      "highlightKeywords": [
+        "图标工坊",
+        "陶瓷釉白",
+        "液态彩",
+        "曜石钛黑"
+      ],
+      "estimatedDurationSec": 9.2,
+      "captureGuide": {
+        "required": true,
+        "action": "录 7~8 秒：打开一个应用的图标工坊弹窗，快速点击切换「陶瓷釉白 / 液态彩 / 曜石钛黑」材质和 3~4 款立体玻璃徽章，保存后展示主界面图标实时刷新。",
+        "tip": "多给材质光泽和色板切换特写，小红书用户对这种精致细节极度买账！",
+        "targetDurationSec": 8,
+        "toolHint": "OpenScreen · 局部缩放聚焦弹窗"
+      },
+      "clip": null,
+      "audio": null,
+      "motion": {
+        "zoomFrom": 1.04,
+        "zoomTo": 1.14,
+        "focusX": 50,
+        "focusY": 48,
+        "transition": "fade"
+      }
+    },
+    {
+      "id": "S07",
+      "act": "proof",
+      "title": "B 站硬核加餐 · Rust + Tauri v2 托管微内核",
+      "visualType": "feature_grid",
+      "includeIn": [
+        "landscape"
+      ],
+      "narration": "底层基于 Rust 和 Tauri v2 打造轻量微内核：静态页内置零子进程秒开，Node 和 Python 自动探测虚拟环境与空闲端口，退出时直接通过进程树彻底回收，常驻桌面几乎零负担。",
+      "headline": "Rust + Tauri v2 轻量托管微内核",
+      "subline": "BILIBILI DEEP DIVE · ARCHITECTURE",
+      "highlightKeywords": [
+        "Rust",
+        "Tauri v2",
+        "零子进程",
+        "进程树彻底回收"
+      ],
+      "estimatedDurationSec": 11.2,
+      "captureGuide": {
+        "required": false,
+        "action": "纯代码架构卡片（仅 B 站 16:9 横屏版出现，无需录屏）",
+        "tip": "自动渲染 4 张精密硬件风格技术参数卡，满足 B 站极客的硬核审片心理。",
+        "targetDurationSec": 11
+      },
+      "clip": null,
+      "audio": null,
+      "motion": {
+        "zoomFrom": 1,
+        "zoomTo": 1,
+        "focusX": 50,
+        "focusY": 50,
+        "transition": "slide",
+        "featureCards": [
+          {
+            "label": "STATIC-WEB",
+            "value": "0 子进程",
+            "detail": "Rust 内置静态服务秒级冷启"
+          },
+          {
+            "label": "WEB & PYTHON",
+            "value": "自动探环境",
+            "detail": "智能识别 .venv / uv / Node + 空闲端口反代"
+          },
+          {
+            "label": "SUPERVISOR",
+            "value": "进程树回收",
+            "detail": "Win JobObject / Unix PGID 零僵尸残留"
+          },
+          {
+            "label": "LIVE REFRESH",
+            "value": "零刷新闭环",
+            "detail": "代码与图标改动实时同步至独立应用窗"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S08",
+      "act": "proof",
+      "title": "B 站硬核加餐 · 10 个标准 MCP 双向互联",
+      "visualType": "screen_clip",
+      "includeIn": [
+        "landscape"
+      ],
+      "narration": "而且 Vision 坚持重连接、不重造轮子，对外暴露了十个标准 MCP 工具。你用 Antigravity、Claude Code 或 Codex 写完项目，一句话就能自动注册上架、启停服务，甚至直接拉运行日志修 Bug。",
+      "headline": "10 个标准 MCP 工具 · 双向直连主流 Agent",
+      "subline": "BILIBILI DEEP DIVE · MCP ECOSYSTEM",
+      "highlightKeywords": [
+        "重连接",
+        "10 个标准 MCP",
+        "自动注册上架",
+        "拉运行日志"
+      ],
+      "estimatedDurationSec": 11.4,
+      "captureGuide": {
+        "required": true,
+        "action": "仅 B 站横屏版需要（录 8~10 秒）：在你的 AI 客户端里触发一次 Vision MCP（如 list_apps 或 register_app），镜头带到 Vision 界面立刻弹出新收录的卡片或状态变化。",
+        "tip": "如果不急着发 B 站，可以先跳过这一镜，不影响小红书/抖音竖屏版直接出片！",
+        "targetDurationSec": 9,
+        "toolHint": "OpenScreen · 横屏 16:9"
+      },
+      "clip": null,
+      "audio": null,
+      "motion": {
+        "zoomFrom": 1,
+        "zoomTo": 1.08,
+        "focusX": 50,
+        "focusY": 50,
+        "transition": "fade"
+      }
+    },
+    {
+      "id": "S09",
+      "act": "cta",
+      "title": "收尾升华 · 互动引导 CTA",
+      "visualType": "cta_card",
+      "includeIn": [
+        "portrait",
+        "landscape"
+      ],
+      "narration": "如果你电脑里也堆满了 AI 写出来的好项目，欢迎来试试 Vision。点个关注不迷路，评论区告诉我，你最想把哪个 Vibe 作品装进桌面！",
+      "headline": "把你所有的 Vibe 作品，装进一个微 OS",
+      "subline": "VISION V2.0 · LOCAL AI APP SPACE",
+      "highlightKeywords": [
+        "Vision",
+        "点个关注",
+        "评论区"
+      ],
+      "estimatedDurationSec": 7.8,
+      "captureGuide": {
+        "required": false,
+        "action": "纯代码电影感收尾片尾卡（自动生成，无需录屏）",
+        "tip": "自动带品牌视觉与互动标签，收束利落不拖沓。",
+        "targetDurationSec": 8
+      },
+      "clip": null,
+      "audio": null,
+      "motion": {
+        "zoomFrom": 1,
+        "zoomTo": 1,
+        "focusX": 50,
+        "focusY": 50,
+        "transition": "fade",
+        "ctaSubtext": "透明液态玻璃 · 独立原生应用窗 · 双向 MCP 活体刷新",
+        "ctaBadges": [
+          "Tauri v2 + Rust",
+          "Claude Code / Codex / Antigravity",
+          "评论区交流"
+        ]
+      }
+    }
+  ],
+  "publish": {
+    "xiaohongshu": {
+      "platform": "xiaohongshu",
+      "label": "小红书",
+      "aspect": "portrait",
+      "coverAspect": "3:4",
+      "titleOptions": [
+        {
+          "title": "受够了开黑框敲命令！我给自己搓了个苹果风桌面微OS✨",
+          "formula": "痛点暴击 + 颜值反差 + 身份共鸣",
+          "score": 96
+        },
+        {
+          "title": "Vibe Coding 写完的工具别吃灰！这个透明玻璃空间太爽了",
+          "formula": "精准人群 + 痛点解药 + 情绪爽感",
+          "score": 92
+        },
+        {
+          "title": "电脑里装满 AI 小工具？我做了一个能变悬浮球的个人 OS",
+          "formula": "场景切入 + 视觉奇观",
+          "score": 89
+        }
+      ],
+      "selectedTitleIndex": 0,
+      "description": "用 AI 几分钟就能 Vibe 出一个超好用的小工具，结果每次想用还得开终端、找端口、切几十个浏览器标签页，最后全在硬盘里吃灰😭\n\n忍不了，我直接用 Rust + Tauri v2 给自己写了个本地微 OS —— Vision：\n\n✨ 单窗口丝滑三态变形：液态玻璃桌面 ⇄ 迷你水晶贴边条 ⇄ Siri 流光悬浮球\n🖥️ 去浏览器化：本地 React / Python 项目点一下直接弹出独立原生桌面窗口\n⚡ 活体自动刷新：直连本机 Claude Code / Codex / Antigravity，边聊边改界面，左边窗口实时热更新\n🎨 内置 Apple 级图标工坊：陶瓷白 / 液态彩 / 曜石黑随便捏\n\n你电脑里现在囤了多少 AI 写的小项目？评论区聊聊你最想把哪个装进桌面 👇",
+      "tags": [
+        "VibeCoding",
+        "独立开发者",
+        "AI效率神器",
+        "桌面美学",
+        "ClaudeCode",
+        "程序员日常",
+        "开源项目"
+      ],
+      "coverBadge": "VIBE CODING 微 OS",
+      "coverHeadline": "告别黑框终端！\n把 AI 作品变成原生 App",
+      "coverSubline": "液态玻璃三态变形 · 边聊边改活体刷新",
+      "pinnedComment": "大家对哪块最感兴趣？想要体验或者看底层怎么接 MCP 的，评论区扣个 1，人多我下一期直接拆解分享！"
+    },
+    "douyin": {
+      "platform": "douyin",
+      "label": "抖音",
+      "aspect": "portrait",
+      "coverAspect": "9:16",
+      "titleOptions": [
+        {
+          "title": "用 AI 写了一堆小工具却懒得开终端？我给自己搓了个液态玻璃微 OS！",
+          "formula": "强场景痛点 + 极致成果",
+          "score": 95
+        },
+        {
+          "title": "一秒缩成悬浮球！本地项目秒变原生桌面软件，Vibe Coding 终极伴侣",
+          "formula": "3秒视觉奇观 + 终极定位",
+          "score": 93
+        },
+        {
+          "title": "别再开几十个浏览器标签页了，看看程序员的桌面微 OS 长啥样",
+          "formula": "强对比反差 + 猎奇心智",
+          "score": 90
+        }
+      ],
+      "selectedTitleIndex": 0,
+      "description": "你电脑里是不是也躺着一堆 AI 写完就吃灰的小工具？我做了一个透明液态玻璃微 OS「Vision」：三态丝滑变形、去浏览器化独立原生窗口、还能直连 AI 边聊边改实时活体刷新！评论区说说你最想把哪个项目放上去👇",
+      "tags": [
+        "AI编程",
+        "独立开发",
+        "科技美学",
+        "效率神器",
+        "程序员",
+        "VibeCoding"
+      ],
+      "coverBadge": "独立开发 · 桌面微 OS",
+      "coverHeadline": "一秒变悬浮球\n本地工具秒变原生 App",
+      "coverSubline": "零终端启动 · AI 边聊边改实时刷新",
+      "pinnedComment": "这个小工具底层是用 Rust + Tauri v2 写的，内存占得很低～想看更多 AI 自研神器记得点个关注！"
+    },
+    "bilibili": {
+      "platform": "bilibili",
+      "label": "B站",
+      "aspect": "landscape",
+      "coverAspect": "16:9",
+      "titleOptions": [
+        {
+          "title": "【独立开发】我用 Rust + Tauri 给自己搓了个「Vibe Coding 个人微 OS」，告别终端和标签页地狱！",
+          "formula": "硬核技术栈 + 痛点解脱 + 作品展示",
+          "score": 97
+        },
+        {
+          "title": "AI 写完的本地工具全在吃灰？我做了个苹果液态玻璃托管空间，还打通了 10 个 MCP 工具",
+          "formula": "真诚痛点 + 颜值亮点 + 硬核协议",
+          "score": 94
+        },
+        {
+          "title": "单窗口三态变形 + 活体自动刷新！用 Tauri v2 打造极轻量本地 AI 应用桌面空间",
+          "formula": "核心卖点前置 + 技术极客风",
+          "score": 91
+        }
+      ],
+      "selectedTitleIndex": 0,
+      "description": "最近玩 Vibe Coding 用 Claude Code / Codex / Antigravity 写了不少本地小工具，但每次用都要开终端、切 venv、找端口，实在太折磨人了。\n\n于是我用 Rust + Tauri v2 + React 19 撸了一个本地微 OS —— Vision：\n00:00 痛点与单窗口三态变形（Full ⇄ Mini ⇄ Orb）\n00:15 为什么本地 Vibe 作品总在硬盘吃灰\n00:24 Apple 液态玻璃质感与贴边水晶条\n00:34 去浏览器化独立原生应用窗口\n00:45 活体自动刷新（边聊边改、改完即现）\n00:58 内置 Apple 级图标工坊\n01:08 Rust 微内核与 10 个标准 MCP 双向联通\n\n如果觉得这个思路有意思，求一个一键三连！也欢迎在评论区聊聊你平时怎么管理自己写的本地项目~",
+      "tags": [
+        "独立开发",
+        "Rust",
+        "Tauri",
+        "MCP",
+        "VibeCoding",
+        "ClaudeCode",
+        "效率工具",
+        "桌面美化"
+      ],
+      "coverBadge": "RUST + TAURI V2 · MCP",
+      "coverHeadline": "我给自己搓了个\nVibe Coding 微 OS",
+      "coverSubline": "三态液态玻璃 · 独立原生窗 · AI 活体自动刷新",
+      "pinnedComment": "视频里展示的所有应用托管和 MCP 工具都跑在本地零云端依赖～大家想看完整架构源码拆解或者想要后续开源动态的话，可以点个关注+三连催更！"
+    }
+  }
+}

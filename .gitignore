@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.remotion/
+.tmp/
+*.log
+.DS_Store
+Thumbs.db
+projects/*/out/*.mp4
+projects/*/out/*.png
+projects/*/assets/audio/*.mp3
+projects/*/assets/audio/*.json
+projects/*/assets/clips/*
+!projects/*/**/.gitkeep
